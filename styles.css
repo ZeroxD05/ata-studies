@@ -259,6 +259,7 @@ footer {
 }
 @media (max-width: 500px) {
   .nav,.hero,.content,footer { padding-left:20px;padding-right:20px; }
+  .hero { overflow-x:clip; }
   .hero-actions { flex-direction:column; }
   .button { width:100%; }
   .hero-art { height:430px;transform:scale(.88);margin-inline:-30px; }
