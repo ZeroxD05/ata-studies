@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="ata_studies – Lernen, Motivation und ehrliche Einblicke ins Studium.">
+  <title>ata_studies | Learning in real life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a class="brand" href="#" aria-label="ata_studies Startseite">
+      <span class="brand-mark">a<span>/</span>s</span>
+      <span>ata_studies</span>
+    </a>
+    <a class="nav-link" href="https://www.tiktok.com/@ata_studies" target="_blank" rel="noopener noreferrer">
+      TikTok
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h3c.3 2.2 1.8 3.7 4 4v3c-1.5-.1-2.9-.5-4-1.2V16a6 6 0 1 1-5-5.9v3.1A3 3 0 1 0 14 16V3Z"/></svg>
+    </a>
+  </nav>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> TIKTOK COMMUNITY</p>
+        <h1 id="hero-title">Study now.<br><em>Win later.</em></h1>
+        <p class="intro">Alltag, Motivation und ehrliche Einblicke ins Lernen – ohne Filter, dafür mit Fokus.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://www.tiktok.com/@ata_studies" target="_blank" rel="noopener noreferrer">
+            Folgen auf TikTok
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-secondary" href="#contact">Kontaktiere mich</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Vorschau des ata_studies Profils">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="phone">
+          <div class="phone-top"><i></i><i></i></div>
+          <div class="phone-screen">
+            <div class="study-card">
+              <div class="study-meta">
+                <span>DAY 01</span>
+                <span>FOCUS</span>
+              </div>
+              <div class="timer">01:24:37</div>
+              <div class="progress"><span></span></div>
+              <p>deep work</p>
+            </div>
+          </div>
+          <div class="phone-bar"></div>
+        </div>
+        <div class="float-card float-top">
+          <span class="float-icon">✓</span>
+          <div><small>HEUTE</small><strong>Fokus erreicht</strong></div>
+        </div>
+        <div class="float-card float-bottom">
+          <div class="avatar">a</div>
+          <div><small>COMMUNITY</small><strong>Keep going</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Themen">
+      <div class="ticker-track">
+        <span>STUDY</span><i>✦</i><span>FOCUS</span><i>✦</i><span>GROWTH</span><i>✦</i><span>REAL LIFE</span><i>✦</i>
+        <span>STUDY</span><i>✦</i><span>FOCUS</span><i>✦</i><span>GROWTH</span><i>✦</i><span>REAL LIFE</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="content" id="contact">
+      <div>
+        <p class="eyebrow"><span></span> ABOUT</p>
+        <h2>Ehrlich. Produktiv.<br><em>Gemeinsam.</em></h2>
+      </div>
+      <div class="about-copy">
+        <p>Hier geht’s nicht um perfekte Ergebnisse, sondern um Fortschritt. Durch kleine Schritte, klare Ziele und echte Momente.</p>
+        <a class="text-link" href="mailto:ata2005hh@gmail.com">Direkt schreiben <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">a<span>/</span>s</span><span>ata_studies</span></a>
+    <div class="footer-links">
+      <button type="button" data-modal="impressum">Impressum</button>
+      <button type="button" data-modal="datenschutz">Datenschutz</button>
+      <button type="button" data-modal="agb">AGB</button>
+    </div>
+    <p>© <span id="year"></span> Ata Zeran</p>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie-Einstellungen">
+    <div>
+      <strong>Cookies & Datenschutz</strong>
+      <p>Diese Website verwendet keine optionalen Tracking-Cookies. Du kannst die Website uneingeschränkt nutzen.</p>
+    </div>
+    <div class="cookie-actions">
+      <button class="cookie-settings" type="button" id="cookie-settings">Details</button>
+      <button class="cookie-accept" type="button" id="cookie-accept">Verstanden</button>
+    </div>
+  </div>
+
+  <dialog class="legal-modal" id="legal-modal">
+    <div class="modal-head">
+      <h2 id="modal-title"></h2>
+      <button type="button" id="modal-close" aria-label="Dialog schließen">×</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
