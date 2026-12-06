@@ -173,6 +173,8 @@ h1 em, h2 em { color: var(--blue); font-style: normal; }
 .float-bottom { left: 0; bottom: 98px; }
 .float-icon { width:32px;height:32px;border-radius:6px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800; }
 .avatar { width:36px;height:36px;border-radius:50%;background:#dbe7f3;color:var(--navy);display:grid;place-items:center;font:700 22px Arial, sans-serif; }
+.computer-icon { border-radius:8px; }
+.computer-icon svg { width:21px;height:21px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round; }
 
 .ticker { height: 76px; border-block: 1px solid var(--line); overflow: hidden; display:flex; align-items:center; }
 .ticker-track { width:max-content; display:flex; align-items:center; animation: ticker 24s linear infinite; }
