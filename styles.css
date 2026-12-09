@@ -70,6 +70,7 @@ button { -webkit-appearance: none; appearance: none; }
   transition: transform .55s cubic-bezier(.22,1,.36,1), opacity .35s ease;
 }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 700; }
+.nav-links { display:flex; align-items:center; gap:20px; }
 .nav-link { display: flex; gap: 9px; align-items: center; color: var(--navy); font-size: 14px; font-weight: 700; }
 .nav-link svg { width: 18px; fill: currentColor; }
 .nav-link:hover { color: var(--blue); }
@@ -443,7 +444,7 @@ footer {
 @media (max-width: 800px) {
   .nav { height:72px; top:6px; width:calc(100% - 24px); }
   .nav.is-scrolled { top:6px;height:54px;width:calc(100% - 24px);padding-inline:14px; }
-  .nav-link { font-size:0; }
+  .nav-link { font-size:12px; }
   .nav-link svg { width:22px; }
   .hero { grid-template-columns:1fr; padding-top:28px; }
   h1 { font-size:clamp(58px,18vw,88px); }
